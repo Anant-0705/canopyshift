@@ -10,3 +10,6 @@ brag-output*/
 *.mp3
 .vercel
 juice.html
+
+.vercel
+.env*
