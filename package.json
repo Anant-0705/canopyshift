@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "npx tsx tests/calculator.test.ts"
+    "test": "npx tsx tests/calculator.test.ts && npx tsx tests/currency.test.ts && npx tsx tests/equivalents.test.ts && npx tsx tests/ledger.test.ts && npx tsx tests/rateLimit.test.ts && npx tsx tests/schemas.test.ts"
   },
   "dependencies": {
     "@google/genai": "^1.0.0",
