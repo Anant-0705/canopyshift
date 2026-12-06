@@ -2,6 +2,9 @@
 
 Built by **Team BurgerOS** (Anant Singhal, Aaditya Singhal, Satvik Srivastava — KIET Deemed to be University) for **Green Shift Hacks 2026**.
 
+- **Live App (Vercel):** https://canopyshift.vercel.app
+- **Demo Video (1080p + ElevenLabs):** https://drive.google.com/file/d/16KQD1AXxDPAVu12QATdtAFZzJKcfM7ar/view
+
 ## What It Does
 CanopyShift turns everyday student and household sustainability choices into measurable yearly carbon avoidance (kg-CO2e), monthly wallet savings (USD & INR), personalized zero-cost 7-day action plans powered by **Gemini 3.5 Flash-Lite**, and a collective **Campus Impact Ledger**.
 
